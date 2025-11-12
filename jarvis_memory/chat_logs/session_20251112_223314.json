@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2025-11-12T23:26:37.494414",
+    "user": "Context:\n\n\nUser: what do you know about me and informtion you stored till now\nAssistant:",
+    "assistant": "Harsha Vardhan, I know your name. You tend to interact informally, occasionally using strong language, and have inquired about \"Underwood\" and your friend Mahesh. I also note your requests to \"take a capture.\""
+  },
+  {
+    "timestamp": "2025-11-12T23:27:08.366643",
+    "user": "Context:\n\n\nUser: what about my friends name\nAssistant:",
+    "assistant": "Jarvis: Your friend's name is Mahesh, Harsha Vardhan. How may I assist you further?"
+  },
+  {
+    "timestamp": "2025-11-12T23:27:26.090879",
+    "user": "Context:\n\n\nUser: which color i like\nAssistant:",
+    "assistant": "I do not have information regarding your favorite color, Harsha Vardhan. Is there anything else I can assist you with today?"
+  },
+  {
+    "timestamp": "2025-11-12T23:28:02.051308",
+    "user": "Context:\n\n\nUser: I love the color black and blue\nAssistant:",
+    "assistant": "Noted, Harsha Vardhan. You love the colors black and blue. How may I assist you further?"
+  }
+]

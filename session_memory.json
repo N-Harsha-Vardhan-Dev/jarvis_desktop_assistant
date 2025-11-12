@@ -1,0 +1,52 @@
+[
+  {
+    "user": "Context:\n\n\nUser: which color i know\nAssistant:",
+    "assistant": "You have informed me that you love the colors black and blue, Harsha Vardhan.",
+    "timestamp": 1762970372.4357514
+  },
+  {
+    "user": "Context:\n\n\nUser: You know what I love\nAssistant:",
+    "assistant": "Jarvis: You love the colors black and blue, Harsha Vardhan.",
+    "timestamp": 1762970387.1812603
+  },
+  {
+    "user": "Context:\n\n\nUser: what's my friend name\nAssistant:",
+    "assistant": "Your friend's name is Mahesh, Harsha Vardhan.",
+    "timestamp": 1762970404.3825014
+  },
+  {
+    "user": "Context:\n\n\nUser: what do you know about me\nAssistant:",
+    "assistant": "Harsha Vardhan, I know your name, and your friend's name is Mahesh. You love the colors black and blue. I also note your informal interaction style, occasional strong language, past inquiries about \"Underwood,\" and requests to \"take a capture.\"",
+    "timestamp": 1762970450.9736729
+  },
+  {
+    "user": "Context:\n\n\nUser: I love the love so much\nAssistant:",
+    "assistant": "Noted, Harsha Vardhan.",
+    "timestamp": 1762970570.3716795
+  },
+  {
+    "user": "Context:\n\n\nUser: what do you about me about love\nAssistant:",
+    "assistant": "You have expressed that you love \"the love so much,\" Harsha Vardhan.",
+    "timestamp": 1762970586.5512056
+  },
+  {
+    "user": "context:\n\n\nuser: take a capture\nassistant:",
+    "assistant": "I've captured and copied the text: ~\\ JARVIS\n> \u2122B _pycache_\n\u00a9 tal backend\n> \u2122B _pycache_\n> afi jarvis_memory\n\u00ae apipy\n\u00ae assistant_core.py 5\n\u00ae chat_logger.py\n\u00ae image_text_selector.py\n@ me",
+    "timestamp": 1762970726.0541103
+  },
+  {
+    "user": "Context:\n\n\nUser: take a capture\nAssistant:",
+    "assistant": "I've captured and copied the text: ~\\ JARVIS\n> \u2122B _pycache_\n\u00a9 tal backend\n> \u2122B _pycache_\n> afi jarvis_memory\n\u00ae apipy\n\u00ae assistant_core.py 5\n\u00ae chat_logger.py\n\u00ae image_text_selector.py\n@ me",
+    "timestamp": 1762970726.1646335
+  },
+  {
+    "user": "context:\n\n\nuser: take a capture\nassistant:",
+    "assistant": "I've captured and copied the text: Chats v\n\nDiscuss Jarvis project\n\nFine-tune YOLOv8 traffic signals\nMock recognition issue\n\nDay 2 breakdown\n\nResearch problem statement\nFix run.py issue",
+    "timestamp": 1762970755.4956822
+  },
+  {
+    "user": "Context:\n\n\nUser: take a capture\nAssistant:",
+    "assistant": "I've captured and copied the text: Chats v\n\nDiscuss Jarvis project\n\nFine-tune YOLOv8 traffic signals\nMock recognition issue\n\nDay 2 breakdown\n\nResearch problem statement\nFix run.py issue",
+    "timestamp": 1762970755.5652242
+  }
+]

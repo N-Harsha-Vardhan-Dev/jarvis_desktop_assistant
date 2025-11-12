@@ -1,0 +1,11 @@
+google-generativeai
+speechrecognition
+pyttsx3
+opencv-python
+pytesseract
+pillow
+pyautogui
+fastapi
+uvicorn
+requests
+tk
